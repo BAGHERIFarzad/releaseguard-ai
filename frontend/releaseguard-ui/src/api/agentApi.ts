@@ -5,7 +5,8 @@ import type {
   ReleaseAnalysisReport,
 } from "../types/release";
 
-const API_BASE_URL = "http://localhost:5086";
+const API_BASE_URL =
+  import.meta.env.VITE_API_BASE_URL || "http://localhost:5086";
 
 export async function analyzeRelease(
   request: AnalyzeReleaseRequest
