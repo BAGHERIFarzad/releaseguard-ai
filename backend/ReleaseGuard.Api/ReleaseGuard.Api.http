@@ -1,0 +1,6 @@
+@ReleaseGuard.Api_HostAddress = http://localhost:5086
+
+GET {{ReleaseGuard.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
