@@ -189,6 +189,14 @@ dotnet user-secrets list
 5. Approve the GitLab issue draft.
 6. Open the real GitLab issue created by the app.
 
+## Live Demo
+
+Frontend:
+https://releaseguard-ai.vercel.app/
+
+Backend:
+https://releaseguard-api.onrender.com/
+
 ## License
 
 This project is released under the MIT License.
